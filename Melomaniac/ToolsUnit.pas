@@ -376,6 +376,8 @@ begin
   MainForm.InfoPanelPathLabel.Text := Path;
   MainForm.InfoPanelPathLabel.Hint := MainForm.InfoPanelPathLabel.Text;
   MainForm.DurationLabel.Text := Duration;
+
+  MainForm.TrayIcon.Hint := ExtractFileName(Path);
 end;
 
 class procedure TTools.ConnectGlowEffect(
