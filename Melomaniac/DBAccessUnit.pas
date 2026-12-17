@@ -248,7 +248,7 @@ begin
   try
     InParams := TParamsExt.Create;
     try
-      InParams.Add(APlayItemsList, 'PlayItemsList');
+      InParams.AddAsRef(APlayItemsList, 'PlayItemsList');
 
       DBAParamsFunc(Proc, InParams, nil);
     finally
@@ -325,7 +325,7 @@ begin
   try
     InParams := TParamsExt.Create;
     try
-      InParams.Add(APlayItemsList, 'PlayItemsList');
+      InParams.AddAsRef(APlayItemsList, 'PlayItemsList');
 
       DBAParamsFunc(Proc, InParams, nil);
     finally
@@ -417,7 +417,7 @@ begin
     InParams := TParamsExt.Create;
     try
       InParams.Add(APath, 'Path');
-      InParams.Add(APlayItemsList, 'PlayItemsList');
+      InParams.AddAsRef(APlayItemsList, 'PlayItemsList');
 
       DBAParamsFunc(Proc, InParams, nil);
     finally

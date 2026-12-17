@@ -78,10 +78,12 @@ uses
   CommonToolsUnit in '..\MelomaciacCommon\CommonToolsUnit.pas',
   FMX.MessageBox in '..\..\DevelopmentsCollection\FMX.MessageBox\FMX.MessageBox.pas' {MessageBoxForm},
   TypesUnit in 'TypesUnit.pas',
-//  HostScanner in '..\..\DevelopmentsCollection\HostScanner\HostScanner.pas',
   Windows.LocalIPs in '..\..\DevelopmentsCollection\HostScanner\Windows.LocalIPs.pas',
   FMX.PasswordEditHelper in '..\..\DevelopmentsCollection\FMX.PasswordEditHelper.pas',
-  NET.UDPEcho in '..\..\DevelopmentsCollection\Net.Locator\NET.UDPEcho.pas';
+  NET.UDPEcho in '..\..\DevelopmentsCollection\Net.Locator\NET.UDPEcho.pas',
+  FMX.ButtonDecorator in '..\..\DevelopmentsCollection\FMX.Decorator\FMX.ButtonDecorator.pas',
+  FMX.EditDecorator in '..\..\DevelopmentsCollection\FMX.Decorator\FMX.EditDecorator.pas',
+  FMX.ControlDecorator in '..\..\DevelopmentsCollection\FMX.Decorator\FMX.ControlDecorator.pas';
 
 {$R *.res}
 

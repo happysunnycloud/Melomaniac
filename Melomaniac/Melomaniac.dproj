@@ -374,6 +374,9 @@
         <DCCReference Include="..\..\DevelopmentsCollection\HostScanner\Windows.LocalIPs.pas"/>
         <DCCReference Include="..\..\DevelopmentsCollection\FMX.PasswordEditHelper.pas"/>
         <DCCReference Include="..\..\DevelopmentsCollection\Net.Locator\NET.UDPEcho.pas"/>
+        <DCCReference Include="..\..\DevelopmentsCollection\FMX.Decorator\FMX.ButtonDecorator.pas"/>
+        <DCCReference Include="..\..\DevelopmentsCollection\FMX.Decorator\FMX.EditDecorator.pas"/>
+        <DCCReference Include="..\..\DevelopmentsCollection\FMX.Decorator\FMX.ControlDecorator.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>
@@ -421,12 +424,6 @@
                 <DeployFile LocalName="BitMaps\Steampunk\200x200\Play.png" Configuration="Debug" Class="UWP_DelphiLogo150"/>
                 <DeployFile LocalName="BitMaps\Steampunk\Play.png" Configuration="Debug" Class="UWP_DelphiLogo150"/>
                 <DeployFile LocalName="Win32\Debug\Melomaniac.exe" Configuration="Debug" Class="ProjectOutput"/>
-                <DeployFile LocalName="Win32\Debug\Melomaniac.exe" Configuration="Debug" Class="ProjectOutput">
-                    <Platform Name="Win32">
-                        <RemoteName>Melomaniac.exe</RemoteName>
-                        <Overwrite>true</Overwrite>
-                    </Platform>
-                </DeployFile>
                 <DeployClass Name="AdditionalDebugSymbols">
                     <Platform Name="iOSSimulator">
                         <Operation>1</Operation>
