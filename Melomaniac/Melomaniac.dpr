@@ -72,7 +72,7 @@ uses
   CommonTypesUnit in '..\MelomaciacCommon\CommonTypesUnit.pas',
   MP3TAGsReaderUnit in 'TAGReaders\MP3TAGsReaderUnit.pas',
   AddLogUnit in '..\..\DevelopmentsCollection\AddLogUnit.pas',
-  CryptoUtils in '..\MelomaciacCommon\CryptoUtils.pas',
+  CryptoUtils in 'CryptoUtils.pas',
   CommonConstantsUnit in '..\MelomaciacCommon\CommonConstantsUnit.pas',
   RCSettingsFormUnit in 'Forms\RCSettingsFormUnit.pas' {RCSettingsForm},
   CommonToolsUnit in '..\MelomaciacCommon\CommonToolsUnit.pas',

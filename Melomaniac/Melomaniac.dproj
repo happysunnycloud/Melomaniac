@@ -361,7 +361,7 @@
         <DCCReference Include="..\MelomaciacCommon\CommonTypesUnit.pas"/>
         <DCCReference Include="TAGReaders\MP3TAGsReaderUnit.pas"/>
         <DCCReference Include="..\..\DevelopmentsCollection\AddLogUnit.pas"/>
-        <DCCReference Include="..\MelomaciacCommon\CryptoUtils.pas"/>
+        <DCCReference Include="CryptoUtils.pas"/>
         <DCCReference Include="..\MelomaciacCommon\CommonConstantsUnit.pas"/>
         <DCCReference Include="Forms\RCSettingsFormUnit.pas">
             <Form>RCSettingsForm</Form>
