@@ -134,6 +134,11 @@ begin
         end;
         _ResponseOkTo(Response, TResponseHeader.rsSetCurrentComposition);
       end;
+      TRequestHeader.rqMuteUnMute:
+      begin
+        TMainFormMouseClickManager.SoundClicked;
+        _ResponseOkTo(Response, TResponseHeader.rsMuteUnMute);
+      end;
 
       TRequestHeader.rqGetTestString:
       begin

@@ -65,6 +65,7 @@ type
     procedure DoCompositionNameTopLayoutClick(Sender: TObject);
     procedure DoPlayListFrameCloseButtonClick(Sender: TObject);
     procedure DoPlayListItemClick(Sender: TObject);
+    procedure DoVolumePanelClick(Sender: TObject);
 
     procedure DoClientConnect;
     procedure DoClientAuthorized(const ACredential: TCredential);
@@ -383,6 +384,11 @@ begin
   SendRequest(TRequestHeader.rqGetPlayList);
 end;
 
+procedure TMRC.DoVolumePanelClick(Sender: TObject);
+begin
+  SendRequest(TRequestHeader.rqMuteUnMute);
+end;
+
 procedure TMRC.DoPlayListFrameCloseButtonClick(Sender: TObject);
 begin
   FreeAndNil(FPlayListFrame);
@@ -458,6 +464,7 @@ begin
   FRCControlFrame.CompotitionNameTopLayout.HitTest := true;
   FRCControlFrame.CompotitionNameTopLayout.OnClick :=
     DoCompositionNameTopLayoutClick;
+  FRCControlFrame.VolumePanel.OnClick := DoVolumePanelClick;
 end;
 
 procedure TMRC.DisconnectButtonHandlers;

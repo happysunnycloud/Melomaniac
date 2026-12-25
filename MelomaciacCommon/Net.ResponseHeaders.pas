@@ -15,6 +15,7 @@ type
     rsStopRewind = 8,
     rsGetPlayList = 9,
     rsSetCurrentComposition = 10,
+    rsMuteUnMute = 11,
 
     rsGetTestString = 999
   );
@@ -53,6 +54,7 @@ begin
     rsStopRewind: Result := 'StopRewind';
     rsGetPlayList: Result := 'GetPlayList';
     rsSetCurrentComposition: Result := 'SetCurrentComposition';
+    rsMuteUnMute: Result := 'MuteUnMute';
 
     rsGetTestString: Result := 'GetTestString';
   end;
@@ -72,6 +74,7 @@ begin
     Integer(rsStopRewind),
     Integer(rsGetPlayList),
     Integer(rsSetCurrentComposition),
+    Integer(rsMuteUnMute),
     //
     Integer(rsGetTestString):
       Self := TResponseHeader(AVal);

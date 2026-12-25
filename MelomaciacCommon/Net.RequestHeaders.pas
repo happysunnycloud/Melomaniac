@@ -15,6 +15,7 @@ type
     rqStopRewind = 8,
     rqGetPlayList = 9,
     rqSetCurrentComposition = 10,
+    rqMuteUnMute = 11,
 
     rqGetTestString = 999
   );
@@ -53,6 +54,7 @@ begin
     rqStopRewind: Result := 'StopRewind';
     rqGetPlayList: Result := 'GetPlayList';
     rqSetCurrentComposition: Result := 'SetCurrentComposition';
+    rqMuteUnMute: Result := 'MuteUnMute';
 
     rqGetTestString: Result := 'GetTestString';
   end;
@@ -72,6 +74,7 @@ begin
     Integer(rqStopRewind),
     Integer(rqGetPlayList),
     Integer(rqSetCurrentComposition),
+    Integer(rqMuteUnMute),
     //
     Integer(rqGetTestString):
       Self := TRequestHeader(AVal);
