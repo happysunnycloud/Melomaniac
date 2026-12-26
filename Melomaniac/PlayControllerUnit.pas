@@ -59,6 +59,8 @@ type
     class property TimelineTrackerThread: TTimelineTrackerThread read FTimelineTrackerThread;
 
     class procedure Play;
+    // Смещение во времени позволяет пропустить писк в начале некоторых треков
+    class procedure PlayWithTimeShift;
     class procedure Stop;
     class procedure Pause;
     class procedure Mute;
@@ -72,6 +74,7 @@ type
     class procedure First;
     class procedure Prev;
     class procedure Next;
+    // Отрабатывает при старте приложения
     class procedure Current(
       const APlayState: TPlayState;
       const ACurrentTime: TMediaTime);
@@ -278,6 +281,12 @@ begin
   MainForm.TrayMenuItemPause.Visible := true;
 end;
 
+class procedure TPlayController.PlayWithTimeShift;
+begin
+  Play;
+  CurrentTime := START_PLAY_TIME_SHIFT * (MediaTimeScale div 2);
+end;
+
 class procedure TPlayController.Stop;
 var
   LastPlayState: TPlayState;
@@ -385,7 +394,7 @@ class procedure TPlayController.First;
 begin
   Stop;
   SetFirst;
-  Play;
+  PlayWithTimeShift;
 end;
 
 class procedure TPlayController.Prev;
@@ -397,7 +406,7 @@ begin
   SetPrev;
   CurrentTime := 0;
   if LastPlayState = psPlay then
-    Play;
+    PlayWithTimeShift;
 end;
 
 class procedure TPlayController.Next;
@@ -409,7 +418,7 @@ begin
   CopyThenNext;
   CurrentTime := 0;
   if LastPlayState = psPlay then
-    Play;
+    PlayWithTimeShift;
 end;
 
 class procedure TPlayController.Current(
@@ -436,7 +445,7 @@ begin
   CurrentTime := 0;
   SetPlayItem(PlayItem);
   if LastPlayState = psPlay then
-    Play;
+    PlayWithTimeShift;
 end;
 
 class procedure TPlayController.GetCurrentCompositonInfo(
