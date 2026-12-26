@@ -6,7 +6,8 @@ uses
   System.SysUtils, System.Types, System.UITypes, System.Classes, System.Variants,
   FMX.Types, FMX.Controls, FMX.Forms, FMX.Graphics, FMX.Dialogs,
   FMX.FormExtUnit,
-  FMX.Theme, FMX.Controls.Presentation, FMX.StdCtrls, FMX.Edit, FMX.Layouts;
+  FMX.Theme, FMX.StdCtrls, FMX.Edit, FMX.Layouts,
+  FMX.Controls.Presentation;
 
 type
   TRCSettingsForm = class(TFormExt)
@@ -58,6 +59,11 @@ end;
 
 procedure TRCSettingsForm.FormCreate(Sender: TObject);
 begin
+  Theme.ButtonSettings.Container := Self;
+  Theme.ButtonSettings.CornerXRadius := 5;
+  Theme.ButtonSettings.CornerYRadius := 5;
+  Theme.ButtonSettings.DecorateButtons;
+
   TPasswordEditHelper.Create(PasswordEdit);
   TPasswordEditHelper.Create(RetryPasswordEdit);
 

@@ -30,6 +30,8 @@ const
 
   TRASH_DIR_NAME = 'Trash';
 
+  START_PLAY_TIME_SHIFT = 1;
+
 implementation
 
 end.
